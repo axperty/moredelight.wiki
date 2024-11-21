@@ -8,7 +8,9 @@
 - [Toasts](#toasts)
 - [Sandwiches](#sandwiches)
 - [Salads](#salads)
-- [Other Foods](#other-foods)
+- [Omelet](#omelet)
+- [Carrot Soup](#carrot-soup)
+- [Chocolate Popsicle](#chocolate-popsicle)
 
 ## Wooden and Stone Knives
 
@@ -189,9 +191,7 @@ Example:
 
 ***
 
-## Other Foods
-
-### Omelet
+## Omelet
 
 Omelets can be made by putting a fried egg into a furnace, campfire, soul campfire, smoker, stove, or a skillet for thirty seconds, ten seconds, or five seconds. This food item doesn't give you any effects.
 
@@ -199,7 +199,7 @@ Example:
 
 ![omelette](https://github.com/user-attachments/assets/b0a17f0f-d5df-4554-ba38-20b8238b0d66)
 
-### Carrot Soup
+## Carrot Soup
 
 To make a carrot soup, all you need is a milk bucket or a milk bottle, and two carrots. Once you collect these ingredients, place them inside a cooking pot and wait twenty seconds for the meal to finish cooking. This meal will give you the Regeneration effect for five seconds.
 
@@ -207,7 +207,7 @@ Example:
 
 ![carrot_soup](https://github.com/user-attachments/assets/df2368dd-2b7f-4fe4-a977-d9aaed007693)
 
-### Chocolate Popsicle
+## Chocolate Popsicle
 
 To make a chocolate popsicle, get a stick, two ice blocks, and four cocoa beans. Once you collect these ingredients, use a crafting table to get this food item. This food item doesn't give you any effects.
 
