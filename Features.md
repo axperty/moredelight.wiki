@@ -20,6 +20,16 @@ Example:
 
 ### Mashed Potatoes
 
-To make mashed potatoes, all you need is a milk bucket or a milk bottle and two diced potatoes. Once you have these ingredients, place them inside a cooking pot and wait twenty seconds for the meal to finish cooking.
+To make mashed potatoes, all you need is a milk bucket or a milk bottle and two diced potatoes. Once you collect these ingredients, place them inside a cooking pot and wait twenty seconds for the meal to finish cooking.
 
-![mashed_potatoes](https://github.com/user-attachments/assets/2e17df8e-ed3a-4755-b9bf-f330049f5e0f)
+Example:
+
+![mashed_potatoes](https://github.com/user-attachments/assets/5c6bac83-a98c-4853-bcf1-be83d299924e)
+
+### Cooked Diced Potatoes with Chicken Cuts, Beef, or Porkchop
+
+To make diced potatoes with chicken cuts, beef, or porkchop, all you need is chicken or chicken cuts, beef or minced beef, diced potatoes, and an onion. Once you gather these ingredients, place them inside a cooking pot and wait twenty seconds for the meal to finish cooking.
+
+Example:
+
+![cooked_diced_potatoes_with](https://github.com/user-attachments/assets/d40791b6-96b5-4dbb-a70e-47db20ed7e2f)
