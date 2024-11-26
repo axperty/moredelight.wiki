@@ -4,10 +4,9 @@
 - [Meals with Potatoes](#meals-with-potatoes)
 - [Meals with Rice](#meals-with-rice)
 - [Hamburgers](#hamburgers)
-- [Bread Slices](#bread-slices)
-- [Toasts](#toasts)
+- [Bread Slices and Toasts](#bread-slices-and-toasts)
 - [Sandwiches](#sandwiches)
-- [Salads](#salads)
+- [Salads](#chicken-salad)
 - [Omelet](#omelet)
 - [Carrot Soup](#carrot-soup)
 - [Chocolate Popsicle](#chocolate-popsicle)
@@ -45,6 +44,14 @@ To make diced potatoes with chicken cuts, beef, or porkchop, all you need is chi
 Example:
 
 ![cooked_diced_potatoes_with](https://github.com/user-attachments/assets/d40791b6-96b5-4dbb-a70e-47db20ed7e2f)
+
+### Potato Salad
+
+To make a potato salad, all you need is an egg, diced potatoes, and an onion. Once you collect these ingredients, place them inside a cooking pot and wait twenty seconds for the meal to finish cooking. This meal will give you the Regeneration effect for five seconds.
+
+Example:
+
+![potato_salad](https://github.com/user-attachments/assets/27f7195f-ce0c-4f38-9a45-e7fe5cbf8528)
 
 ## Meals with Rice
 
@@ -103,7 +110,9 @@ Example:
 
 ![loaded_hamburger](https://github.com/user-attachments/assets/ce4b86b1-6755-423e-a8ac-409be280040d)
 
-## Bread Slices
+## Bread Slices and Toasts
+
+### Bread Slices
 
 Bread slices can be obtained by cutting one bread item or more on a cutting board, this will give you four bread slices, which are useful to make sandwiches and toasts.
 
@@ -111,7 +120,7 @@ Example:
 
 ![bread_slice](https://github.com/user-attachments/assets/f6162f84-07cc-4120-b20e-a5068d5eb993)
 
-## Toasts
+### Toasts
 
 Toasts can be made by putting a bread slice into a furnace, campfire, soul campfire, smoker, stove, or a skillet for thirty seconds, ten seconds, or five seconds. This food item doesn't give you any effects.
 
@@ -171,23 +180,13 @@ Example:
 
 ***
 
-## Salads
-
-### Chicken Salad
+## Chicken Salad
 
 To make this chicken salad, get a bowl, cabbage or cabbage leaf, a tomato, cooked chicken or cooked chicken cuts, and an onion. Once you collect these ingredients, use a crafting table to get this food item. This food item doesn't give you any effects.
 
 Example:
 
 ![chicken_salad](https://github.com/user-attachments/assets/6c79e248-ce9b-4f76-b0ac-a3d8c3a4eeed)
-
-### Potato Salad
-
-To make a potato salad, all you need is an egg, diced potatoes, and an onion. Once you collect these ingredients, place them inside a cooking pot and wait twenty seconds for the meal to finish cooking. This meal will give you the Regeneration effect for five seconds.
-
-Example:
-
-![potato_salad](https://github.com/user-attachments/assets/27f7195f-ce0c-4f38-9a45-e7fe5cbf8528)
 
 ***
 
