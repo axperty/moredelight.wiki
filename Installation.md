@@ -2,12 +2,16 @@
 
 To simplify the installation process and manage different modded instances, it's highly recommended to use alternative launchers such as [CurseForge App,](https://www.curseforge.com/download/app) [Modrinth App,](https://modrinth.com/app) or [MultiMC.](https://multimc.org/#Download) These options are completely safe to download and free of any kind of viruses.
 
+Once you opened your desired launcher, you will need to add **More Delight** and **Farmer's Delight** to your Minecraft instance.
+
 ### Manual Installation
 
-This mod can be downloaded exclusively from the CurseForge or Modrinth websites. It's available for Fabric, Forge, and Neoforge:
+This mod can be downloaded exclusively from the CurseForge or Modrinth websites. It's available for Fabric, Forge, and Neoforge. The following mods are required in order for More Delight to run:
 
-- **CurseForge**: [Download](https://www.curseforge.com/minecraft/mc-mods/more-delight-forge)
-- **Modrinth**: [Download](https://modrinth.com/mod/more-delight)
+| **Mod Name**               | **CurseForge**                                                                 | **Modrinth**                                                              |
+|----------------------------|--------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| **More Delight**           | [Download](https://www.curseforge.com/minecraft/mc-mods/more-delight-forge)    | [Download](https://modrinth.com/mod/more-delight)                        |
+| **Farmer's Delight**| [Download](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | [Download](https://modrinth.com/mod/farmers-delight)              
 
 Once you're in any of those mod websites, you have to follow these steps:
 
