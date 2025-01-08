@@ -23,3 +23,7 @@ Once you're in any of those mod websites, you have to follow these steps:
 ## Additional Information
 
 Please note that there is not an official version of More Delight for Minecraft Bedrock Edition. If you downloaded More Delight from any other website, like 9Minecraft, please delete the file immediately and [scan your computer for viruses](https://www.youtube.com/watch?v=aJ37b2-OhH8).
+
+### Why is it unsafe to download mods from 9Minecraft?
+
+9Minecraft shares mod files on their own servers without getting permission from the original creators. This is risky because the files could be changed to include harmful code that might damage your computer. On the other hand, websites like CurseForge and Modrinth are the only official places to download More Delight. These sites check all files for viruses and malware, making them safe to use.
