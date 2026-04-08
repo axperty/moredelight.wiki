@@ -14,7 +14,7 @@ This mod introduces new meals and ingredients for the Farmer's Delight mod, whic
 * [Features](https://github.com/axperty/moredelight/wiki/Features) - Learn about the new meals.
 * [Installation](https://github.com/axperty/moredelight/wiki/Installation) - How to install More Delight.
 * [Translations](https://github.com/axperty/moredelight/wiki/Translations) - Help translate the mod.
-* [Help](https://github.com/axperty/stackedblocks/wiki/Help) - Have any questions or need help?
+* [Help](https://github.com/axperty/moredelight/wiki/Help) - Have any questions or need help?
 
 ***
 
