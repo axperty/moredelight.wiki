@@ -5,7 +5,7 @@
 
 ### Welcome to the official More Delight wiki! 
 
-This mod introduces a new meals and ingredients for the Farmer's Delight mod, which greatly improves your culinary experience. Here you will find all the information about More Delight, including the features, and a quick installation guide.
+This mod introduces new meals and ingredients for the Farmer's Delight mod, which greatly improves your culinary experience. Here you will find all the information about More Delight, including the features, and a quick installation guide.
 
 ***
 
