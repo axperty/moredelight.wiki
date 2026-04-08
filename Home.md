@@ -1,5 +1,5 @@
 
-![More Delight](https://cdn.modrinth.com/data/znHQQtuU/images/8f550320a5d50408e5bfbafd9cf390f41d53a5a1.png)
+![More Delight](https://cdn.modrinth.com/data/znHQQtuU/images/653b6f24f05341edcd3cba3164edd0b8d2c0dd71.png)
 
 ***
 
